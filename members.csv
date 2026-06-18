@@ -1,0 +1,5 @@
+MemberId,Name,Balance
+M001,Alice,120
+M002,Bob,50
+M003,Ken,0
+M999,TestUser,75

@@ -1,0 +1,9 @@
+Type,SlotCode,Name,Price,Stock,ExtraProperty
+Beverage,A1,CocaCola,30,3,350ml_Cold
+Beverage,A2,GreenTea,25,8,500ml_Cold
+Beverage,A3,HotCoffee,45,3,250ml_Hot
+Snack,B1,PotatoChips,40,4,60g_Allergen
+Snack,B2,ChocolateBar,35,5,45g_NoAllergen
+Snack,B3,Nuts,50,2,80g_Allergen
+FreshFood,C1,EggSandwich,55,2,2026-06-19 12:00
+FreshFood,C2,BeefRiceBowl,90,1,2026-06-18 20:00
